@@ -2,3 +2,4 @@ madhav,password,user
 madhav,password,user
 madhav,password,user
 khushi,password,admin
+madhav,madhav,user

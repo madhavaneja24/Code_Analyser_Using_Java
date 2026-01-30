@@ -1,0 +1,8 @@
+=== Code Analysis Report ===
+File: login.js
+Language: Unknown
+Lines of code: 24
+Classes: 0
+Methods/Functions: 0
+Control structures: 2
+===========================
